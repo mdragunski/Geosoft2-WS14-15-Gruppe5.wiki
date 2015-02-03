@@ -1,7 +1,7 @@
-Introduction  
-Installation  
-Usage  
-API  
-Licence  
-Metadata  
-Features
+[Introduction](Introduction) 
+[Installation](Installation)  
+[Usage](Usage)  
+[API](API)  
+[Licence](Licence)  
+[Metadata](Metadata)  
+[Features](Features)

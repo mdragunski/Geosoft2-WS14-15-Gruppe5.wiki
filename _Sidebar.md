@@ -1,4 +1,4 @@
-[Introduction](Introduction) 
+[Introduction](Introduction)  
 [Installation](Installation)  
 [Usage](Usage)  
 [API](API)  

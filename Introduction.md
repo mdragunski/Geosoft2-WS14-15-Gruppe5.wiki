@@ -6,8 +6,8 @@ The Project is part of the course "Geoinformatic 2" at the Westfalian Wilhelms-U
 
 The developer-group (Group-5) consits of the following members:
 
-Marc Dragunski
-Jan van Zadelhoff
-Boris Stöcker
-Fabian Weber
-Daniel Ummelmann
+* Marc Dragunski
+* Jan van Zadelhoff
+* Boris Stöcker
+* Fabian Weber
+* Daniel Ummelmann

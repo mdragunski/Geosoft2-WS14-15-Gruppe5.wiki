@@ -5,37 +5,37 @@ We provide extraction of metadata for the following services and their latest su
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 1.1.0
 
-## WCS 
+### WCS 
 * used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.0
 
-## WFS
+### WFS
 * used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 1.1.0 - 2.0
 
-## CSW
+### CSW
 * used parser: xml2js
 * extracted metadata: to come ...
 * supported versions: 2.0.2
 
-## SOS
+### SOS
 * used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 1.0.0
 
-## KML
+### KML
 * used parser: jsonix
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.2
 
-## GML
+### GML
 * used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.1.2
 
-## h-geo microformats
+### h-geo microformats
 * used parser: microformat-node
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.0

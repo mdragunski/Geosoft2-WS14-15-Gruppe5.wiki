@@ -28,12 +28,12 @@ We provide extraction of metadata for the following services and their latest su
 * supported versions: 1.0.0
 
 ## KML
-* used parser: xml2js
+* used parser: jsonix
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.2
 
 ## GML
-* used parser: jsonix
+* used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 2.1.2
 

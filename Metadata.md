@@ -43,4 +43,4 @@ We provide extraction of metadata for the following services and their latest su
 * supported versions: 2.0
 
 
-**Don't forget to add the "Service = *your-ogc-service*" tag in the url you want to submit! Otherwise the url may not be routed to the right parser!**
+**Don't forget to add the "Service=*your-ogc-service*" tag in the url you want to submit! Otherwise the url may not be routed to the right parser!**

@@ -4,7 +4,7 @@ GeoRate is a community driven geo-ressource commenting platform with a vast scal
 
 The Project is part of the course "Geoinformatic 2" at the Westfalian Wilhelms-University of Münster (Germany) and was developed by B.Sc. students.
 
-The developer-group (Group-5) consits of the following members:
+The developer-group (Group-5) consists of the following members:
 
 * Marc Dragunski
 * Jan van Zadelhoff

@@ -1,6 +1,6 @@
 We provide extraction of metadata for the following services and their latest supported versions. For other versions the parser may not work correctly. Through downward compatibility the most older versions should work too!
 
-## WMS
+### WMS
 * used parser: xml2js
 * extracted metadata: bbox as geojson polygon feature
 * supported versions: 1.1.0
